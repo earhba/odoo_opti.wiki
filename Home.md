@@ -25,6 +25,7 @@ This wiki include Odoo ERP core development document and guide
 * For a 5 user site = 2 CPU server and 2 GB Ram
 * For 20 user site = 4 CPU server and 8 GB Ram
 * For 100+ user site = recommend splitting app and database servers, 2 x 8 CPU servers with 32 GB Ram
+
 Eg : 
  **Minimum Server Specification**
 * Processor = Intel (64 bit)
