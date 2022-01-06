@@ -34,3 +34,7 @@ Eg :
 * Memory = 8 Gigabyte
 * OS >= Ubuntu 14.04 LTS
 
+### Testing deployment environment
+We are hosting and testing  our all products on AWS.
+
+
