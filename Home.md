@@ -12,13 +12,13 @@ This wiki include Odoo ERP core development document and guide
 8. odoo forum for issue as well as query solving.
 
 ## Technology used (CE repo)
-* * * python 3.7 or python 3.8 
-* * * javaScript 
-* * * scss
-* * * css
-* * * html 
-* * * PostgreSQL_
-* * * Owl -This is template developed for odoo
+* python 3.7 or python 3.8 
+* javaScript 
+* scss
+* css
+* html 
+* PostgreSQL_
+* Owl -This is template developed for odoo
 
 ## Basic Server requirement for set up development environment and deployment 
 
