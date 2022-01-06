@@ -1,0 +1,1 @@
+Reference : [Architecture](https://doc.odoo.com/trunk/server/02_architecture)
