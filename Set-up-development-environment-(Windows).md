@@ -1,6 +1,7 @@
 ### Local development environment
 # Install python 
 Download latest python version (>3.8) and run exe. [Python exe](https://www.python.org/downloads/windows/)
+
 After installation open CMD and run `python`
 Then it will applier installed python version and execute python cmd
 type `exit` and exit from python interpreter
