@@ -1,5 +1,5 @@
 ### Local development environment
-# Install python 
+### Install python 
 Download latest python version (>3.8) and run exe. [Python EXE](https://www.python.org/downloads/windows/)
 
 After installation open CMD and run `python`
@@ -11,7 +11,7 @@ type `exit` and exit from python interpreter
 Reference: [https://phoenixnap.com/kb/how-to-install-python-3-windows](https://phoenixnap.com/kb/how-to-install-python-3-windows)
 
     
-# Pip install 
+### Pip install 
 Open CMD and run bellow 
 
 `python -m pip install --upgrade pip`
