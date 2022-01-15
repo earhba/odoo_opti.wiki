@@ -78,7 +78,7 @@ If above command running without error you can access  http://localhost:8069/ ,(
 
 Next time you can run wwithout `-i base`
 
-`C:\odoo> python odoo-bin -r odoo15 -w odoo15  -d odoo15 '
+`C:\odoo> python odoo-bin -r odoo15 -w odoo15  -d odoo15 `
 
 
 
