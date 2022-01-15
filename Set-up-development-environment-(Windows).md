@@ -55,15 +55,15 @@ Downloads community version from git
 
 Move to downloaded odoo folder
 
-`C:\> cd oddo/`
+`C:\> cd odoo/`
 
 Prepare Wheel to install requirements 
 
-`C:\> pip install setuptools wheel`
+`C:\odoo> pip install setuptools wheel`
 
 Install requirements Pip 
 
-`C:\> pip install -r requirements.txt`
+`C:\odoo> pip install -r requirements.txt`
 
 ### Running Odoo 
 move to odoo folder
