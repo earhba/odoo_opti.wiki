@@ -71,7 +71,7 @@ move to odoo folder
 
 Running with DB 
 
-`C:\> python odoo-bin -r oddo15 -w oddo15  -d oddo15 -i base` 
+`C:\> python odoo-bin -r oddo15 -w odoo15  -d odoo15 -i base` 
 
 
 
