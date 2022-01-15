@@ -35,7 +35,8 @@ Download latest version and install
 
 [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
-After install create user oddo15 and database named odoo15
+After install create user odoo15 and database named odoo15 use password also as odoo15.
+Then Assign new user to DB
 
 ### Install Nodejs 
 Download and install nodejs.[https://nodejs.org/en/download/](https://nodejs.org/en/download/)
@@ -54,7 +55,7 @@ Downloads community version from git
 
 Move to downloaded odoo folder
 
-`C:\> cd \oddo`
+`C:\> cd oddo/`
 
 Prepare Wheel to install requirements 
 
@@ -71,7 +72,15 @@ move to odoo folder
 
 Running with DB 
 
-`C:\> python odoo-bin -r oddo15 -w odoo15  -d odoo15 -i base` 
+`C:\odoo> python odoo-bin -r odoo15 -w odoo15  -d odoo15 -i base` 
+
+If above command running without error you can access  http://localhost:8069/ ,(admin/admin).
+
+Next time you can run wwithout `-i base`
+
+`C:\odoo> python odoo-bin -r odoo15 -w odoo15  -d odoo15 '
+
+
 
 
 
