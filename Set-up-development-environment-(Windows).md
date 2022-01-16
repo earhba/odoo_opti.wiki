@@ -30,6 +30,13 @@ Download pyCharm community version and install
 
 Reference : [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows)
 
+
+Press `Ctrl+Alt+S` to open the IDE settings and select Plugins.
+
+
+From menu select plugin and search "Odoo", then it will appear 3 modules , you can install 3 of them.
+
+
 ### Install PostgreSQL and PgAdmin
 Download latest version and install 
 
