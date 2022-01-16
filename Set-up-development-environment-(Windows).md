@@ -4,7 +4,7 @@ first follow the below YouTube link to setup your environment.
 Video guide [https://www.youtube.com/watch?v=eD12tbz6BC4](https://www.youtube.com/watch?v=eD12tbz6BC4)
 
 ### Install python 
-Download latest python version (>3.8, 3.8 is recommended) and run exe. [Python EXE](https://www.python.org/downloads/windows/)
+Download latest python version (>3.8, 3.8 is recommended [link](https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe)) and run exe. [Python EXE](https://www.python.org/downloads/windows/)
 
 After installation open CMD and run `python`
 
